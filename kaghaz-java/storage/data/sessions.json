@@ -1,0 +1,222 @@
+[
+  {
+    "key": "ses_b88d6c8d0c38356f9e",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-24T16:43:42.000Z",
+    "last_seen_at": "2026-12-24T16:44:13.000Z",
+    "expires_at": "2026-12-25T00:43:42.000Z",
+    "revoked_at": "2026-12-24T16:44:18.000Z",
+    "ip": "122.129.67.211",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+  },
+  {
+    "key": "ses_fab68276f08fcc4a80",
+    "user_id": "usr_staff",
+    "created_at": "2026-12-24T16:44:23.000Z",
+    "last_seen_at": "2026-12-24T16:44:23.000Z",
+    "expires_at": "2026-12-25T00:44:23.000Z",
+    "revoked_at": "2026-12-24T16:44:49.000Z",
+    "ip": "122.129.67.211",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+  },
+  {
+    "key": "ses_3465b78fdbe07aa8c2",
+    "user_id": "usr_user",
+    "created_at": "2026-12-24T16:44:54.000Z",
+    "last_seen_at": "2026-12-24T16:48:25.000Z",
+    "expires_at": "2026-12-25T00:44:54.000Z",
+    "revoked_at": null,
+    "ip": "122.129.67.211",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+  },
+  {
+    "key": "ses_681fdf16285cdbce23",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-24T17:14:09.000Z",
+    "last_seen_at": "2026-12-24T17:14:09.000Z",
+    "expires_at": "2026-12-25T01:14:09.000Z",
+    "revoked_at": null,
+    "ip": "43.242.177.97",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_366ebcb699edb9f6b5",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-24T17:34:31.000Z",
+    "last_seen_at": "2026-12-24T17:34:31.000Z",
+    "expires_at": "2026-12-25T01:34:31.000Z",
+    "revoked_at": null,
+    "ip": "122.129.67.211",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+  },
+  {
+    "key": "ses_c15b93b3486b6b69ed",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T03:39:13.000Z",
+    "last_seen_at": "2026-12-25T03:40:43.000Z",
+    "expires_at": "2026-12-25T11:39:13.000Z",
+    "revoked_at": "2026-12-25T07:42:59.000Z",
+    "ip": "223.123.107.148",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_184adb09881948dbd0",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T05:03:32.000Z",
+    "last_seen_at": "2026-12-25T05:03:32.000Z",
+    "expires_at": "2026-12-25T13:03:32.000Z",
+    "revoked_at": null,
+    "ip": "122.129.67.42",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+  },
+  {
+    "key": "ses_7f989cbc4778b1ca5c",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T07:43:07.000Z",
+    "last_seen_at": "2026-12-25T07:57:10.000Z",
+    "expires_at": "2026-12-25T15:43:07.000Z",
+    "revoked_at": "2026-12-25T12:26:51.000Z",
+    "ip": "122.129.67.35",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_1f986a5c5ad788aaa9",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T12:26:56.000Z",
+    "last_seen_at": "2026-12-25T12:26:56.000Z",
+    "expires_at": "2026-12-25T20:26:56.000Z",
+    "revoked_at": "2026-12-25T15:57:26.000Z",
+    "ip": "122.129.67.34",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_359aeba7ba455a4a4d",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T15:57:31.000Z",
+    "last_seen_at": "2026-12-25T15:57:31.000Z",
+    "expires_at": "2026-12-25T23:57:31.000Z",
+    "revoked_at": "2026-12-25T15:57:47.000Z",
+    "ip": "122.129.67.57",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_012cb360529da207ae",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T15:58:41.000Z",
+    "last_seen_at": "2026-12-25T15:58:41.000Z",
+    "expires_at": "2026-12-25T23:58:41.000Z",
+    "revoked_at": "2026-12-25T15:59:07.000Z",
+    "ip": "122.129.67.57",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_c7e57a669cdc1511e3",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-25T19:07:28.000Z",
+    "last_seen_at": "2026-12-25T19:08:00.000Z",
+    "expires_at": "2026-12-26T03:07:28.000Z",
+    "revoked_at": null,
+    "ip": "122.129.67.56",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_ae69dabaedba10d3a7",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-26T14:35:33.000Z",
+    "last_seen_at": "2026-12-26T14:35:33.000Z",
+    "expires_at": "2026-12-26T22:35:33.000Z",
+    "revoked_at": "2026-12-26T14:35:53.000Z",
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_0d7ae9f9caf6209a05",
+    "user_id": "usr_user",
+    "created_at": "2026-12-26T14:35:57.000Z",
+    "last_seen_at": "2026-12-26T14:36:33.000Z",
+    "expires_at": "2026-12-26T22:35:57.000Z",
+    "revoked_at": "2026-12-26T14:36:53.000Z",
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_5e6d68ac9b0035a26c",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-26T14:36:56.000Z",
+    "last_seen_at": "2026-12-26T14:36:56.000Z",
+    "expires_at": "2026-12-26T22:36:56.000Z",
+    "revoked_at": "2026-12-26T14:37:11.000Z",
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_6b56bb94bca9913e36",
+    "user_id": "usr_user",
+    "created_at": "2026-12-26T14:37:14.000Z",
+    "last_seen_at": "2026-12-26T14:37:14.000Z",
+    "expires_at": "2026-12-26T22:37:14.000Z",
+    "revoked_at": "2026-12-26T14:37:22.000Z",
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_8359f8aa2d6d662e2c",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-26T14:37:27.000Z",
+    "last_seen_at": "2026-12-26T14:37:27.000Z",
+    "expires_at": "2026-12-26T22:37:27.000Z",
+    "revoked_at": "2026-12-26T14:37:42.000Z",
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_0fe81fb915f184ca70",
+    "user_id": "usr_user",
+    "created_at": "2026-12-26T14:37:46.000Z",
+    "last_seen_at": "2026-12-26T14:37:46.000Z",
+    "expires_at": "2026-12-26T22:37:46.000Z",
+    "revoked_at": "2026-12-26T17:26:08.000Z",
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_eecf55f8c5dc17a780",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-26T17:27:29.000Z",
+    "last_seen_at": "2026-12-26T17:28:00.000Z",
+    "expires_at": "2026-12-27T01:27:29.000Z",
+    "revoked_at": null,
+    "ip": "149.40.214.253",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_a07cad36725b8f02bb",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-26T17:30:41.000Z",
+    "last_seen_at": "2026-12-26T17:30:41.000Z",
+    "expires_at": "2026-12-27T01:30:41.000Z",
+    "revoked_at": null,
+    "ip": "122.129.67.230",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "key": "ses_f73c088b5098c0def6",
+    "user_id": "usr_admin",
+    "created_at": "2026-12-29T15:40:45.000Z",
+    "last_seen_at": "2026-12-29T15:40:45.000Z",
+    "expires_at": "2026-12-29T23:40:45.000Z",
+    "revoked_at": null,
+    "ip": "0:0:0:0:0:0:0:1",
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "key": "ses_85a7c3efc29799a50e",
+    "user_id": "usr_staff",
+    "created_at": "2026-12-29T16:00:40.000Z",
+    "last_seen_at": "2026-12-29T16:00:40.000Z",
+    "expires_at": "2026-12-30T00:00:40.000Z",
+    "revoked_at": null,
+    "ip": "10.90.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Freebuff/0.0.212 Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36"
+  }
+]

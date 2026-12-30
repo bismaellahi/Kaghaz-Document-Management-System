@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1120">
+  <title>About &amp; Team - Kaghaz DMS</title>
+  <link rel="stylesheet" href="/assets/css/app.css?v=1">
+  <style>
+    html{background:#0b1120;}
+    body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 0%,rgba(99,102,241,.3) 0%,transparent 50%),radial-gradient(circle at 90% 30%,rgba(34,211,238,.12) 0%,transparent 45%),#0b1120;background-attachment:fixed;}
+    body::before{display:none;}
+    .about-standalone{max-width:1120px;margin:0 auto;padding:24px 20px 56px;}
+    .about-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;flex-wrap:wrap;}
+    .about-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-serif);font-size:1.2rem;font-weight:700;color:#f8fafc;text-decoration:none;}
+    .about-brand .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(160deg,#6366f1,#4f46e5);display:inline-flex;align-items:center;justify-content:center;}
+    .about-actions{display:flex;gap:10px;flex-wrap:wrap;}
+    @media (max-width:560px){.about-top{flex-direction:column;align-items:flex-start;}.about-actions{width:100%;}.about-actions .btn{flex:1;}.about-standalone{padding:18px 14px 40px;}}
+  </style>
+</head>
+<body>
+  <div class="about-standalone">
+    <div class="about-top">
+      <a class="about-brand" href="/">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="20" height="20"><path d="M19 14h18l10 10v26H19z" fill="#f8fafc"/><path d="M37 14v10h10" fill="#22d3ee"/><path d="M25 34h14M25 40h14M25 46h9" stroke="#4f46e5" stroke-width="3" stroke-linecap="round"/></svg></span>
+        Kaghaz DMS
+      </a>
+      <div class="about-actions">
+        <a class="btn btn-secondary" href="/">Home</a>
+        <a class="btn btn-primary" href="/#/about">Open in Workspace</a>
+      </div>
+    </div>
+
+    <main class="about-v2">
+      <header class="about-hero">
+        <p class="about-eyebrow">About the project</p>
+        <h1 class="about-hero-title">About &amp; Team</h1>
+        <p class="about-hero-p">Kaghaz DMS is a secure, practical document management workspace built by Software Engineering students as their Software Construction and Development course project.</p>
+        <div class="about-hero-chips">
+          <span class="about-chip">Software Construction and Development</span>
+          <span class="about-chip">Software Engineering</span>
+          <span class="about-chip">Semester 5</span>
+          <span class="about-chip">2026</span>
+        </div>
+      </header>
+
+      <div class="about-stats">
+        <div class="about-stat"><div class="about-stat-num">4</div><div class="about-stat-label">team members</div></div>
+        <div class="about-stat"><div class="about-stat-num">4</div><div class="about-stat-label">languages</div></div>
+        <div class="about-stat"><div class="about-stat-num">3</div><div class="about-stat-label">user roles</div></div>
+        <div class="about-stat"><div class="about-stat-num">2</div><div class="about-stat-label">sign-in steps</div></div>
+      </div>
+
+      <section class="about-panel">
+        <div class="about-sec-head"><div><h2 class="about-sec-title">Our mission</h2><p class="about-lede">We built Kaghaz DMS to make document handling clear, safe, and useful for a real academic workspace.</p></div></div>
+        <div class="about-mission-grid">
+          <article class="about-mission-card tone-blue"><span class="about-mission-num">01</span><h3>Secure</h3><p>Protect every document with approvals, versions, and audit trails.</p></article>
+          <article class="about-mission-card tone-plum"><span class="about-mission-num">02</span><h3>Organize</h3><p>Keep files, folders, and records easy to find and manage.</p></article>
+          <article class="about-mission-card tone-teal"><span class="about-mission-num">03</span><h3>Collaborate</h3><p>Give students and staff one clear place to share work.</p></article>
+        </div>
+      </section>
+
+      <section class="about-panel">
+        <div class="about-sec-head"><div><h2 class="about-sec-title">What you can do</h2></div></div>
+        <div class="about-feature-grid">
+          <article class="about-feature"><div><h3>Encrypted files</h3><p>Every uploaded version is encrypted with AES-256-GCM before it is saved.</p></div></article>
+          <article class="about-feature"><div><h3>Version history</h3><p>Compare the text of two versions and roll back without losing anything.</p></div></article>
+          <article class="about-feature"><div><h3>Search</h3><p>Find documents by title, tags, owner or the text inside them.</p></div></article>
+          <article class="about-feature"><div><h3>Sharing and comments</h3><p>Give view or edit access and discuss a document in one place.</p></div></article>
+          <article class="about-feature"><div><h3>Two-step sign-in</h3><p>An email code or an authenticator app protects each account.</p></div></article>
+          <article class="about-feature"><div><h3>Audit trail</h3><p>Actions are recorded in a hash-chained log that can be verified.</p></div></article>
+        </div>
+      </section>
+
+      <section class="about-panel">
+        <div class="about-sec-head"><div><h2 class="about-sec-title">How a document moves</h2></div></div>
+        <ol class="about-flow">
+          <li><span>1</span><h3>Draft</h3><p>The owner uploads and prepares the document.</p></li>
+          <li><span>2</span><h3>Review</h3><p>Staff approve it, or return it with a note.</p></li>
+          <li><span>3</span><h3>Approved</h3><p>It can now be signed electronically.</p></li>
+          <li><span>4</span><h3>Published</h3><p>The final version is ready to use.</p></li>
+        </ol>
+      </section>
+
+      <section class="about-panel about-instructor">
+        <div class="about-sec-head"><div><h2 class="about-sec-title">Instructor</h2><p class="about-lede">Project guided and evaluated under the supervision of our course instructor.</p></div></div>
+        <div class="about-instructor-card">
+          <div class="about-instructor-pic">
+            <div class="avatar" style="background:#4f46e5;color:#fff">M</div>
+          </div>
+          <div class="about-instructor-body">
+            <h3 class="about-instructor-name">Madina Ali</h3>
+            <p class="about-role-chip">Course instructor</p>
+            <p class="about-lede">Software Engineering · Software Construction and Development</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-panel about-team-section">
+        <div class="about-sec-head"><div><h2 class="about-sec-title">Team members</h2><p class="about-lede">The students who designed, built and tested Kaghaz DMS.</p></div></div>
+        <div class="about-team-grid">
+          <article class="about-team-card is-lead" style="--c:#059669">
+            <div class="about-team-av"><img class="about-team-photo" src="/pic1.jpeg" alt="Anas Khan"></div>
+            <h3 class="about-team-name">Anas Khan</h3>
+            <span class="about-team-role">Team Leader</span>
+            <span class="about-team-roll">24BSSW040</span>
+          </article>
+          <article class="about-team-card is-lead" style="--c:#d97706">
+            <div class="about-team-av"><img class="about-team-photo" src="/pic9.jpeg" alt="Hiba Afzal"></div>
+            <h3 class="about-team-name">Hiba Afzal</h3>
+            <span class="about-team-role">Co-Leader</span>
+            <span class="about-team-roll">24BSSW084</span>
+          </article>
+          <article class="about-team-card" style="--c:#7c3aed">
+            <div class="about-team-av"><img class="about-team-photo" src="/pic10.jpeg" alt="Bisma Ellahi"></div>
+            <h3 class="about-team-name">Bisma Ellahi</h3>
+            <span class="about-team-role">UI/UX Designer</span>
+            <span class="about-team-roll">24BSSW058</span>
+          </article>
+          <article class="about-team-card" style="--c:#4f46e5">
+            <div class="about-team-av"><img class="about-team-photo" src="/pic3.jpeg" alt="Taha Ahmad Sidique"></div>
+            <h3 class="about-team-name">Taha Ahmad Sidique</h3>
+            <span class="about-team-role">Planner</span>
+            <span class="about-team-roll">24BSSW076</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-panel">
+        <div class="about-sec-head"><div><h2 class="about-sec-title">Built with</h2><p class="about-lede">Technology and security choices behind the workspace.</p></div></div>
+        <div class="about-stack">
+          <span class="about-chip">Java 21</span>
+          <span class="about-chip">HTML, CSS &amp; Vanilla JavaScript</span>
+          <span class="about-chip">Chart.js</span>
+          <span class="about-chip">AES-256-GCM encryption</span>
+          <span class="about-chip">JSON REST API</span>
+          <span class="about-chip">Local JSON storage</span>
+        </div>
+      </section>
+
+      <section class="about-message">
+        <h2 class="about-message-title">Our message</h2>
+        <p>Good systems make good work easier. Kaghaz DMS brings documents, approvals, and history together so a student workspace can feel as dependable as a professional one.</p>
+        <p class="about-message-by">— The Kaghaz DMS team</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

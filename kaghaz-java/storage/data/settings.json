@@ -1,0 +1,40 @@
+[
+    {
+        "key": "global",
+        "site_name": "Kaghaz DMS",
+        "allowed_extensions": [
+            "pdf",
+            "docx",
+            "png",
+            "jpg",
+            "jpeg",
+            "webp"
+        ],
+        "assignable_extensions": [
+            "pdf",
+            "docx",
+            "png",
+            "jpg",
+            "jpeg",
+            "webp",
+            "txt",
+            "md",
+            "csv"
+        ],
+        "max_file_size_mb": 20,
+        "default_storage_limit_mb": 102400,
+        "force_2fa": true,
+        "session_idle_minutes": 30,
+        "session_ttl_hours": 8,
+        "max_failed_logins": 5,
+        "lockout_minutes": 15,
+        "auto_backup_enabled": true,
+        "backup_interval_hours": 24,
+        "backup_keep": 7,
+        "trash_retention_days": 30,
+        "archive_purge_days": 365,
+        "currency": "USD",
+        "storage_cost_per_gb": 0.11999999999999999555910790149937383830547332763671875,
+        "updated_at": "2026-12-24T11:09:14.000Z"
+    }
+]

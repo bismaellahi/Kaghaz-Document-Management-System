@@ -1,0 +1,252 @@
+[
+    {
+        "key": "ntf_9827ba3b1c50f9d289",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Employment Contract 2026\" was approved by Maya Admin.",
+        "link": "doc_f63559c7db38d60eb8",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_678bd1a93bb30ce8c9",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Office Lease Agreement\" was approved by Maya Admin.",
+        "link": "doc_2c5dfb4ea01ed06fb3",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_2e5ff030517c025daf",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document published",
+        "body": "\"Office Lease Agreement\" is now published.",
+        "link": "doc_2c5dfb4ea01ed06fb3",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_36289084de33e8b152",
+        "user_id": "usr_admin",
+        "type": "approval",
+        "title": "Document awaiting review",
+        "body": "\"Q4 Financial Report\" is ready for review.",
+        "link": "doc_150234a62ea59f868a",
+        "read_at": "2026-12-25T03:40:33.000Z",
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_e5e91e431db7fa4e5d",
+        "user_id": "usr_staff",
+        "type": "approval",
+        "title": "Document awaiting review",
+        "body": "\"Q4 Financial Report\" is ready for review.",
+        "link": "doc_150234a62ea59f868a",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_35290672f8d2abcea8",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Invoice 1042 - Office Supplies\" was approved by Maya Admin.",
+        "link": "doc_9f57736ae179e41b64",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_a5b222c057e50e9dfc",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Invoice 1043 - Cloud Hosting\" was approved by Maya Admin.",
+        "link": "doc_88da4580454ef8c349",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_c894e061ce4701aca1",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document published",
+        "body": "\"Invoice 1043 - Cloud Hosting\" is now published.",
+        "link": "doc_88da4580454ef8c349",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_3d3bfb9df8eade431d",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Health and Safety Policy\" was approved by Maya Admin.",
+        "link": "doc_97cea61795cdb6face",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_a7458458a8e39fbed0",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document published",
+        "body": "\"Health and Safety Policy\" is now published.",
+        "link": "doc_97cea61795cdb6face",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_ed7525ebd81b59286a",
+        "user_id": "usr_admin",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Master Services Agreement\" was approved by Maya Admin.",
+        "link": "doc_6cc70b302cbccb2193",
+        "read_at": "2026-12-25T03:40:33.000Z",
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_b13211d13706f1b273",
+        "user_id": "usr_admin",
+        "type": "approval",
+        "title": "Document published",
+        "body": "\"Master Services Agreement\" is now published.",
+        "link": "doc_6cc70b302cbccb2193",
+        "read_at": "2026-12-25T03:40:33.000Z",
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_58ebad75965e5c2afe",
+        "user_id": "usr_admin",
+        "type": "approval",
+        "title": "Document awaiting review",
+        "body": "\"Board Performance Report\" is ready for review.",
+        "link": "doc_0a19d72178d7367f08",
+        "read_at": "2026-12-25T03:40:33.000Z",
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_e429cc77b7e6529a50",
+        "user_id": "usr_admin",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Insurance Renewal Notice\" was approved by Maya Admin.",
+        "link": "doc_f1a4acdb92d9269b09",
+        "read_at": "2026-12-25T03:40:33.000Z",
+        "created_at": "2026-12-24T16:43:35.000Z"
+    },
+    {
+        "key": "ntf_85d59bb20a65581e31",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Tax Registration Certificate\" was approved by Maya Admin.",
+        "link": "doc_464c6f998cca2bb1b7",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:36.000Z"
+    },
+    {
+        "key": "ntf_29e817ee2cc3fe135c",
+        "user_id": "usr_user",
+        "type": "share",
+        "title": "A document was shared with you",
+        "body": "Maya Admin shared \"Master Services Agreement\" with you (edit access).",
+        "link": "doc_6cc70b302cbccb2193",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:36.000Z"
+    },
+    {
+        "key": "ntf_2af61cd12706fd8019",
+        "user_id": "usr_ayesha",
+        "type": "share",
+        "title": "A document was shared with you",
+        "body": "Ayesha User shared \"Office Lease Agreement\" with you (view access).",
+        "link": "doc_2c5dfb4ea01ed06fb3",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:36.000Z"
+    },
+    {
+        "key": "ntf_b15ca7f8fee6a77abe",
+        "user_id": "usr_user",
+        "type": "share",
+        "title": "A document was shared with you",
+        "body": "Omar Staff shared \"Board Performance Report\" with you (view access).",
+        "link": "doc_0a19d72178d7367f08",
+        "read_at": null,
+        "created_at": "2026-12-24T16:43:36.000Z"
+    },
+    {
+        "key": "ntf_0ccc09b4f708e911b4",
+        "user_id": "usr_staff",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Board Performance Report\" was approved by ANAS KHAN.",
+        "link": "doc_0a19d72178d7367f08",
+        "read_at": null,
+        "created_at": "2026-12-25T03:39:30.000Z"
+    },
+    {
+        "key": "ntf_58b133d617c35f9072",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Board Performance Report\" was approved by ANAS KHAN.",
+        "link": "doc_0a19d72178d7367f08",
+        "read_at": null,
+        "created_at": "2026-12-25T03:39:30.000Z"
+    },
+    {
+        "key": "ntf_b3686cde5386b2d051",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"Q4 Financial Report\" was approved by ANAS KHAN.",
+        "link": "doc_150234a62ea59f868a",
+        "read_at": null,
+        "created_at": "2026-12-25T03:39:33.000Z"
+    },
+    {
+        "key": "ntf_930da6d733b969c3ec",
+        "user_id": "usr_admin",
+        "type": "approval",
+        "title": "Document awaiting review",
+        "body": "\"3rd Merit List GCUH\" is ready for review.",
+        "link": "doc_d9cf5f4863922a7ad5",
+        "read_at": null,
+        "created_at": "2026-12-26T14:36:48.000Z"
+    },
+    {
+        "key": "ntf_33984b4a00e6420635",
+        "user_id": "usr_staff",
+        "type": "approval",
+        "title": "Document awaiting review",
+        "body": "\"3rd Merit List GCUH\" is ready for review.",
+        "link": "doc_d9cf5f4863922a7ad5",
+        "read_at": null,
+        "created_at": "2026-12-26T14:36:48.000Z"
+    },
+    {
+        "key": "ntf_222764247773b08dd7",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document approved",
+        "body": "\"3rd Merit List GCUH\" was approved by ANAS KHAN.",
+        "link": "doc_d9cf5f4863922a7ad5",
+        "read_at": null,
+        "created_at": "2026-12-26T14:37:06.000Z"
+    },
+    {
+        "key": "ntf_1961888e1976b87b96",
+        "user_id": "usr_user",
+        "type": "approval",
+        "title": "Document published",
+        "body": "\"3rd Merit List GCUH\" is now published.",
+        "link": "doc_d9cf5f4863922a7ad5",
+        "read_at": null,
+        "created_at": "2026-12-26T14:37:34.000Z"
+    }
+]

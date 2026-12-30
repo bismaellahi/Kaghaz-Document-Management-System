@@ -1,0 +1,56 @@
+[
+    {
+        "key": "fld_legal",
+        "name": "Legal",
+        "color": "#1d4ed8",
+        "scope": "global",
+        "owner_id": null,
+        "created_at": "2026-10-05T16:43:35.000Z",
+        "updated_at": "2026-10-05T16:43:35.000Z"
+    },
+    {
+        "key": "fld_records",
+        "name": "Company Records",
+        "color": "#0f766e",
+        "scope": "global",
+        "owner_id": null,
+        "created_at": "2026-10-05T16:43:35.000Z",
+        "updated_at": "2026-10-05T16:43:35.000Z"
+    },
+    {
+        "key": "fld_finance",
+        "name": "Finance",
+        "color": "#b45309",
+        "scope": "global",
+        "owner_id": null,
+        "created_at": "2026-10-05T16:43:35.000Z",
+        "updated_at": "2026-10-05T16:43:35.000Z"
+    },
+    {
+        "key": "fld_my_contracts",
+        "name": "My Contracts",
+        "color": "#1d4ed8",
+        "scope": "personal",
+        "owner_id": "usr_user",
+        "created_at": "2026-10-05T16:43:35.000Z",
+        "updated_at": "2026-10-05T16:43:35.000Z"
+    },
+    {
+        "key": "fld_ids",
+        "name": "Personal IDs",
+        "color": "#0f766e",
+        "scope": "personal",
+        "owner_id": "usr_user",
+        "created_at": "2026-10-05T16:43:35.000Z",
+        "updated_at": "2026-10-05T16:43:35.000Z"
+    },
+    {
+        "key": "fld_my_finance",
+        "name": "My Finance",
+        "color": "#b45309",
+        "scope": "personal",
+        "owner_id": "usr_user",
+        "created_at": "2026-10-05T16:43:35.000Z",
+        "updated_at": "2026-10-05T16:43:35.000Z"
+    }
+]

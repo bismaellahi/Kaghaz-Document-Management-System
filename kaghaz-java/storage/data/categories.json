@@ -1,0 +1,47 @@
+[
+    {
+        "key": "cat_contracts",
+        "name": "Contracts",
+        "color": "#1d4ed8",
+        "description": "Agreements, leases, and employment contracts.",
+        "retention_months": 84,
+        "created_at": "2026-07-27T16:43:35.000Z",
+        "updated_at": "2026-07-27T16:43:35.000Z"
+    },
+    {
+        "key": "cat_finance",
+        "name": "Finance",
+        "color": "#b45309",
+        "description": "Invoices, tax records, and financial statements.",
+        "retention_months": 120,
+        "created_at": "2026-07-27T16:43:35.000Z",
+        "updated_at": "2026-07-27T16:43:35.000Z"
+    },
+    {
+        "key": "cat_identity",
+        "name": "Identity",
+        "color": "#0f766e",
+        "description": "IDs, certificates, and registration documents.",
+        "retention_months": 60,
+        "created_at": "2026-07-27T16:43:35.000Z",
+        "updated_at": "2026-07-27T16:43:35.000Z"
+    },
+    {
+        "key": "cat_reports",
+        "name": "Reports",
+        "color": "#6d28d9",
+        "description": "Internal reports, proposals, and board packs.",
+        "retention_months": 36,
+        "created_at": "2026-07-27T16:43:35.000Z",
+        "updated_at": "2026-07-27T16:43:35.000Z"
+    },
+    {
+        "key": "cat_policies",
+        "name": "Policies",
+        "color": "#be123c",
+        "description": "Company policies, procedures, and guidelines.",
+        "retention_months": 60,
+        "created_at": "2026-07-27T16:43:35.000Z",
+        "updated_at": "2026-07-27T16:43:35.000Z"
+    }
+]

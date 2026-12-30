@@ -1,0 +1,35 @@
+[
+    {
+        "key": "shr_35a3b7b1ed6f78611e",
+        "document_id": "doc_6cc70b302cbccb2193",
+        "owner_id": "usr_admin",
+        "shared_with": "usr_user",
+        "shared_with_email": "user@kaghaz.local",
+        "shared_with_name": "Ayesha User",
+        "permission": "edit",
+        "created_by": "usr_admin",
+        "created_at": "2026-12-24T16:43:36.000Z"
+    },
+    {
+        "key": "shr_4900a23b8eed5b3967",
+        "document_id": "doc_2c5dfb4ea01ed06fb3",
+        "owner_id": "usr_user",
+        "shared_with": "usr_ayesha",
+        "shared_with_email": "bilal@kaghaz.local",
+        "shared_with_name": "Bilal Khan",
+        "permission": "view",
+        "created_by": "usr_user",
+        "created_at": "2026-12-24T16:43:36.000Z"
+    },
+    {
+        "key": "shr_4a5285c72833c60f02",
+        "document_id": "doc_0a19d72178d7367f08",
+        "owner_id": "usr_staff",
+        "shared_with": "usr_user",
+        "shared_with_email": "user@kaghaz.local",
+        "shared_with_name": "Ayesha User",
+        "permission": "view",
+        "created_by": "usr_staff",
+        "created_at": "2026-12-24T16:43:36.000Z"
+    }
+]

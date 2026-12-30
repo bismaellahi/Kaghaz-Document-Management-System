@@ -1,0 +1,12 @@
+[
+  {
+    "key": "storage_100gb",
+    "applied_at": "2026-12-24T11:09:14.000Z",
+    "limit_mb": 102400
+  },
+  {
+    "key": "audit_head",
+    "hash": "82f16265a6390de63c76a71a69c84211ccff24f35365270a13a3fa48e83a5f4d",
+    "updated_at": "2026-12-29T16:00:40.576Z"
+  }
+]
